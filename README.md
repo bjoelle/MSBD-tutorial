@@ -1,9 +1,17 @@
 ---
 author: Joëlle Barido-Sottani
-level: Intermediate
 title: The MSBD package
 subtitle: Inferring lineage-dependent birth and death rates
-beastversion: 2.7.x
+beastversion_tutorial: 2.7.x
+workflow: Advanced analysis
+status: current
+keywords:
+- birth-death
+- diversification
+packages:
+- MSBD
+domains:
+- macroevolution
 ---
 
 
